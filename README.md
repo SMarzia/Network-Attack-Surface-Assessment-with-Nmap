@@ -1,4 +1,4 @@
-# Enterprise Network Attack Surface Assessment with Nmap
+# Network Attack Surface Assessment with Nmap
 
 A lab-based network assessment of **Metasploitable 2** using Nmap. The
 project covers host discovery, TCP/UDP enumeration, service and OS
