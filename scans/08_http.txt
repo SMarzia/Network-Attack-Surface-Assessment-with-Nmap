@@ -1,0 +1,18 @@
+# Nmap 7.991 scan initiated Thu Dec  3 03:07:57 2026 as: /usr/lib/nmap/nmap --script http-enum,http-title -p 80 -oN scans/08_http.txt 192.168.80.129
+Nmap scan report for 192.168.80.129
+Host is up (0.0012s latency).
+
+PORT   STATE SERVICE
+80/tcp open  http
+|_http-title: Metasploitable2 - Linux
+| http-enum: 
+|   /tikiwiki/: Tikiwiki
+|   /test/: Test page
+|   /phpinfo.php: Possible information file
+|   /phpMyAdmin/: phpMyAdmin
+|   /doc/: Potentially interesting directory w/ listing on 'apache/2.2.8 (ubuntu) dav/2'
+|   /icons/: Potentially interesting folder w/ directory listing
+|_  /index/: Potentially interesting folder
+MAC Address: 00:0C:29:94:B8:A1 (VMware)
+
+# Nmap done at Thu Dec  3 03:08:15 2026 -- 1 IP address (1 host up) scanned in 17.53 seconds

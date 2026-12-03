@@ -1,0 +1,4 @@
+# Nmap 7.991 scan initiated Wed Dec  2 23:38:32 2026 as: /usr/lib/nmap/nmap -p- -T4 --min-rate 1000 -Pn -oA scans/02_allports 192.168.80.129
+Host: 192.168.80.129 ()	Status: Up
+Host: 192.168.80.129 ()	Ports: 21/open/tcp//ftp///, 22/open/tcp//ssh///, 23/open/tcp//telnet///, 25/open/tcp//smtp///, 53/open/tcp//domain///, 80/open/tcp//http///, 111/open/tcp//rpcbind///, 139/open/tcp//netbios-ssn///, 445/open/tcp//microsoft-ds///, 3306/open/tcp//mysql///, 5900/open/tcp//vnc///
+# Nmap done at Wed Dec  2 23:40:45 2026 -- 1 IP address (1 host up) scanned in 132.41 seconds

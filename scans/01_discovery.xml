@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.991 scan initiated Wed Dec  2 23:28:10 2026 as: /usr/lib/nmap/nmap -sn -oA scans/01_discovery 192.168.80.0/24 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -sn -oA scans/01_discovery 192.168.80.0/24" start="1796272090" startstr="Wed Dec  2 23:28:10 2026" version="7.991" xmloutputversion="1.05">
+<verbose level="0"/>
+<debugging level="0"/>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.80.1" addrtype="ipv4"/>
+<address addr="00:50:56:C0:00:01" addrtype="mac" vendor="VMware"/>
+<hostnames>
+</hostnames>
+<times srtt="544" rttvar="3751" to="100000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.80.129" addrtype="ipv4"/>
+<address addr="00:0C:29:94:B8:A1" addrtype="mac" vendor="VMware"/>
+<hostnames>
+</hostnames>
+<times srtt="1995" rttvar="5000" to="100000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.80.254" addrtype="ipv4"/>
+<address addr="00:50:56:F4:23:66" addrtype="mac" vendor="VMware"/>
+<hostnames>
+</hostnames>
+<times srtt="369" rttvar="2225" to="100000"/>
+</host>
+<host><status state="up" reason="localhost-response" reason_ttl="0"/>
+<address addr="192.168.80.128" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+</host>
+<runstats><finished time="1796272101" timestr="Wed Dec  2 23:28:21 2026" summary="Nmap done at Wed Dec  2 23:28:21 2026; 256 IP addresses (4 hosts up) scanned in 11.00 seconds" elapsed="11.00" exit="success"/><hosts up="4" down="252" total="256"/>
+</runstats>
+</nmaprun>

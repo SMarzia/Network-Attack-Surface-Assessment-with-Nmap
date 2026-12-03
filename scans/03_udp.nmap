@@ -1,0 +1,58 @@
+# Nmap 7.991 scan initiated Thu Dec  3 00:42:38 2026 as: /usr/lib/nmap/nmap -sU --top-ports 50 -Pn -oA scans/03_udp 192.168.80.129
+Nmap scan report for 192.168.80.129
+Host is up (0.0024s latency).
+
+PORT      STATE         SERVICE
+7/udp     open|filtered echo
+53/udp    open          domain
+67/udp    open|filtered dhcps
+68/udp    open|filtered dhcpc
+69/udp    open|filtered tftp
+80/udp    closed        http
+111/udp   open          rpcbind
+123/udp   closed        ntp
+135/udp   closed        msrpc
+136/udp   open|filtered profile
+137/udp   open          netbios-ns
+138/udp   open|filtered netbios-dgm
+139/udp   open|filtered netbios-ssn
+161/udp   closed        snmp
+162/udp   open|filtered snmptrap
+445/udp   open|filtered microsoft-ds
+500/udp   closed        isakmp
+514/udp   closed        syslog
+518/udp   open|filtered ntalk
+520/udp   closed        route
+593/udp   open|filtered http-rpc-epmap
+626/udp   open|filtered serialnumberd
+631/udp   open|filtered ipp
+996/udp   open|filtered vsinet
+997/udp   closed        maitrd
+998/udp   open|filtered puparp
+999/udp   closed        applix
+1025/udp  open|filtered blackjack
+1026/udp  closed        win-rpc
+1027/udp  closed        unknown
+1433/udp  open|filtered ms-sql-s
+1434/udp  closed        ms-sql-m
+1645/udp  open|filtered radius
+1646/udp  closed        radacct
+1701/udp  closed        L2TP
+1812/udp  open|filtered radius
+1900/udp  closed        upnp
+2048/udp  closed        dls-monitor
+2049/udp  open          nfs
+2222/udp  closed        msantipiracy
+3283/udp  open|filtered netassistant
+3456/udp  closed        IISrpc-or-vat
+4500/udp  closed        nat-t-ike
+5060/udp  open|filtered sip
+5353/udp  closed        zeroconf
+20031/udp open|filtered bakbonenetvault
+32768/udp closed        omad
+49152/udp open|filtered unknown
+49153/udp open|filtered unknown
+49154/udp open|filtered unknown
+MAC Address: 00:0C:29:94:B8:A1 (VMware)
+
+# Nmap done at Thu Dec  3 00:42:56 2026 -- 1 IP address (1 host up) scanned in 17.99 seconds

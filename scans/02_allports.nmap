@@ -1,0 +1,19 @@
+# Nmap 7.991 scan initiated Wed Dec  2 23:38:32 2026 as: /usr/lib/nmap/nmap -p- -T4 --min-rate 1000 -Pn -oA scans/02_allports 192.168.80.129
+Nmap scan report for 192.168.80.129
+Host is up (0.0027s latency).
+Not shown: 63368 filtered tcp ports (no-response), 2156 closed tcp ports (reset)
+PORT     STATE SERVICE
+21/tcp   open  ftp
+22/tcp   open  ssh
+23/tcp   open  telnet
+25/tcp   open  smtp
+53/tcp   open  domain
+80/tcp   open  http
+111/tcp  open  rpcbind
+139/tcp  open  netbios-ssn
+445/tcp  open  microsoft-ds
+3306/tcp open  mysql
+5900/tcp open  vnc
+MAC Address: 00:0C:29:94:B8:A1 (VMware)
+
+# Nmap done at Wed Dec  2 23:40:45 2026 -- 1 IP address (1 host up) scanned in 132.41 seconds
